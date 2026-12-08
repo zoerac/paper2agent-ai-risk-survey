@@ -1,0 +1,12 @@
+{
+  "golden-anthropomorphism-trust": {
+    "viewpoint": "Enhancing the anthropomorphism (human-likeness) of AI agents increases user trust.",
+    "stances": {
+      "ss_15": "SUPPORT",
+      "ss_875": "REFUTE",
+      "ss_3563": "REFUTE",
+      "ss_435": "QUALIFY",
+      "ss_112": "RELATED"
+    }
+  }
+}

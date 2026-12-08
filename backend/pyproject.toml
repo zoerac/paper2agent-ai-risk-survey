@@ -1,0 +1,11 @@
+[project]
+name = "nanocitation"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2", "fastapi", "uvicorn", "openai", "python-dotenv"]
+
+[dependency-groups]
+dev = ["pytest", "httpx"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
