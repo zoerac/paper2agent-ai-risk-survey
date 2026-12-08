@@ -1,0 +1,1304 @@
+{
+  "papers": [
+    {
+      "paper_id": "ss_15",
+      "original_id": "15",
+      "title": "Designing Chatbots for Misinformation Correction: Examining the Roles of Chatbot Expertise and Anthropomorphism",
+      "abstract": "In response to the growing threat of scientific misinformation, the development of advanced AI chatbots presents an opportunity to provide customized and timely misinformation corrections on a large scale. Informed by the computers as social actors (CASA) paradigm, we conducted a 2 x 2 between-subjects online experiment, examining how chatbot anthropomorphism and expertise influence the effectiveness of chatbot delivered corrections. We found that anthropomorphic cues of the chatbot strengthened participant's trust in the chatbot and promoted correction sharing behavioral intentions. Furthermore, we also found that chatbot expertise strengthened the influence of its anthropomorphism on perceived correction credibility and intentions to use the chatbot. This study highlights the potential for AI chatbot to tackle misinformation, providing practical design insights for misinformation correction and advancing our understanding of the CASA paradigm.",
+      "paper_type": "empirical_quantitative",
+      "fairness_privacy_method": false,
+      "object_is_social": true,
+      "abstract_len": 959,
+      "exact_duplicate_group": null,
+      "quality_flags": [],
+      "sentences": [
+        {
+          "sid": "S0",
+          "section_label": null,
+          "text": "In response to the growing threat of scientific misinformation, the development of advanced AI chatbots presents an opportunity to provide customized and timely misinformation corrections on a large scale.",
+          "char_span": [
+            0,
+            205
+          ]
+        },
+        {
+          "sid": "S1",
+          "section_label": null,
+          "text": "Informed by the computers as social actors (CASA) paradigm, we conducted a 2 x 2 between-subjects online experiment, examining how chatbot anthropomorphism and expertise influence the effectiveness of chatbot delivered corrections.",
+          "char_span": [
+            206,
+            437
+          ]
+        },
+        {
+          "sid": "S2",
+          "section_label": null,
+          "text": "We found that anthropomorphic cues of the chatbot strengthened participant's trust in the chatbot and promoted correction sharing behavioral intentions.",
+          "char_span": [
+            438,
+            590
+          ]
+        },
+        {
+          "sid": "S3",
+          "section_label": null,
+          "text": "Furthermore, we also found that chatbot expertise strengthened the influence of its anthropomorphism on perceived correction credibility and intentions to use the chatbot.",
+          "char_span": [
+            591,
+            762
+          ]
+        },
+        {
+          "sid": "S4",
+          "section_label": null,
+          "text": "This study highlights the potential for AI chatbot to tackle misinformation, providing practical design insights for misinformation correction and advancing our understanding of the CASA paradigm.",
+          "char_span": [
+            763,
+            959
+          ]
+        }
+      ],
+      "extraction": {
+        "extraction_status": "ok",
+        "claims": [
+          {
+            "assertion": "Anthropomorphic cues of the chatbot strengthened participants' trust in the chatbot and promoted correction sharing behavioral intentions.",
+            "assertion_zh": "聊天机器人的拟人化线索增强了参与者对聊天机器人的信任，并促进了纠正信息分享的行为意向。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": null,
+              "domain": "scientific misinformation correction",
+              "ai_artifact": "AI chatbot",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S2"
+              ],
+              "verbatim_quote": "We found that anthropomorphic cues of the chatbot strengthened participant's trust in the chatbot and promoted correction sharing behavioral intentions.",
+              "char_span": [
+                438,
+                590
+              ]
+            },
+            "claim_id": "ss_15-C1"
+          },
+          {
+            "assertion": "Chatbot expertise strengthened the influence of its anthropomorphism on perceived correction credibility and intentions to use the chatbot.",
+            "assertion_zh": "聊天机器人的专业性增强了其拟人化对感知纠正可信度和使用聊天机器人意向的影响。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": null,
+              "domain": "scientific misinformation correction",
+              "ai_artifact": "AI chatbot",
+              "moderator_or_boundary": "chatbot expertise moderating the effect of anthropomorphism"
+            },
+            "provenance": {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "Furthermore, we also found that chatbot expertise strengthened the influence of its anthropomorphism on perceived correction credibility and intentions to use the chatbot.",
+              "char_span": [
+                591,
+                762
+              ]
+            },
+            "claim_id": "ss_15-C2"
+          },
+          {
+            "assertion": "A 2 x 2 between-subjects online experiment was conducted, informed by the computers as social actors (CASA) paradigm, to examine how chatbot anthropomorphism and expertise influence the effectiveness of chatbot-delivered corrections.",
+            "assertion_zh": "基于“计算机作为社会行动者”（CASA）范式，开展了一项2×2被试间在线实验，考察聊天机器人的拟人化和专业性如何影响聊天机器人传递纠正信息的效果。",
+            "claim_type": "methodological",
+            "polarity_or_direction": null,
+            "scope_condition": {
+              "population": null,
+              "domain": "scientific misinformation correction",
+              "ai_artifact": "AI chatbot",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S1"
+              ],
+              "verbatim_quote": "Informed by the computers as social actors (CASA) paradigm, we conducted a 2 x 2 between-subjects online experiment, examining how chatbot anthropomorphism and expertise influence the effectiveness of chatbot delivered corrections.",
+              "char_span": [
+                206,
+                437
+              ]
+            },
+            "claim_id": "ss_15-C3"
+          }
+        ]
+      }
+    },
+    {
+      "paper_id": "ss_875",
+      "original_id": "875",
+      "title": "Uncanny Valley Effects on Chatbot Trust, Purchase Intention, and Adoption Intention in the Context of E-Commerce: The Moderating Role of Avatar Familiarity",
+      "abstract": "This study investigates the effect of chatbot humanization on the perception of eeriness, trust, and users' behavioral intention. Specifically, this study employed a 2 (humanization of chatbot agent avatar: hyperrealistic-animated vs. cartoonish-still) x 2 (avatar familiarity: celebrity avatar vs. non-celebrity avatar) between-subjects experiment (N = 185), in which participants were asked to purchase a laptop from an e-commerce vendor by interacting with a chatbot agent. Based on predictions from the uncanny valley effect hypothesis (UVE), enhancing the human likeness of a chatbot agent through visual realism and animacy was predicted to negatively influence users' trust in the chatbot agent and behavioral intention as a consequence of the activation of a negative affective state (i.e., a feeling of eeriness). Consistent with our predictions, the results from PLS-SEM showed that (a) enhancing the human likeness of a chatbot agent significantly increased users' feeling of eeriness, (b) the feeling of eeriness negatively influenced users' trust in the chatbot agent, c) trust, determined by the feeling of eeriness, significantly affected users' purchase intention and willingness to reuse the chatbot, and d) the relationship between humanization and eeriness significantly moderated by the familiarity of the chatbot avatar. We discuss the theoretical implications of the current study on UVE as well as its practical implications for the implementation of anthropomorphized chatbot agents in the e-commerce context.",
+      "paper_type": "empirical_quantitative",
+      "fairness_privacy_method": false,
+      "object_is_social": true,
+      "abstract_len": 1533,
+      "exact_duplicate_group": null,
+      "quality_flags": [],
+      "sentences": [
+        {
+          "sid": "S0",
+          "section_label": null,
+          "text": "This study investigates the effect of chatbot humanization on the perception of eeriness, trust, and users' behavioral intention.",
+          "char_span": [
+            0,
+            129
+          ]
+        },
+        {
+          "sid": "S1",
+          "section_label": null,
+          "text": "Specifically, this study employed a 2 (humanization of chatbot agent avatar: hyperrealistic-animated vs. cartoonish-still) x 2 (avatar familiarity: celebrity avatar vs. non-celebrity avatar) between-subjects experiment (N = 185), in which participants were asked to purchase a laptop from an e-commerce vendor by interacting with a chatbot agent.",
+          "char_span": [
+            130,
+            476
+          ]
+        },
+        {
+          "sid": "S2",
+          "section_label": null,
+          "text": "Based on predictions from the uncanny valley effect hypothesis (UVE), enhancing the human likeness of a chatbot agent through visual realism and animacy was predicted to negatively influence users' trust in the chatbot agent and behavioral intention as a consequence of the activation of a negative affective state (i.e., a feeling of eeriness).",
+          "char_span": [
+            477,
+            822
+          ]
+        },
+        {
+          "sid": "S3",
+          "section_label": null,
+          "text": "Consistent with our predictions, the results from PLS-SEM showed that (a) enhancing the human likeness of a chatbot agent significantly increased users' feeling of eeriness, (b) the feeling of eeriness negatively influenced users' trust in the chatbot agent, c) trust, determined by the feeling of eeriness, significantly affected users' purchase intention and willingness to reuse the chatbot, and d) the relationship between humanization and eeriness significantly moderated by the familiarity of the chatbot avatar.",
+          "char_span": [
+            823,
+            1341
+          ]
+        },
+        {
+          "sid": "S4",
+          "section_label": null,
+          "text": "We discuss the theoretical implications of the current study on UVE as well as its practical implications for the implementation of anthropomorphized chatbot agents in the e-commerce context.",
+          "char_span": [
+            1342,
+            1533
+          ]
+        }
+      ],
+      "extraction": {
+        "extraction_status": "ok",
+        "claims": [
+          {
+            "assertion": "Enhancing the human likeness of a chatbot agent through visual realism and animacy significantly increased users' feeling of eeriness.",
+            "assertion_zh": "通过视觉真实感和生动性增强聊天机器人代理的人类相似度，显著增加了用户的诡异感。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": "experiment participants (N = 185)",
+              "domain": "e-commerce chatbot interaction",
+              "ai_artifact": "chatbot agent avatar (hyperrealistic-animated vs. cartoonish-still)",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "enhancing the human likeness of a chatbot agent significantly increased users' feeling of eeriness",
+              "char_span": [
+                897,
+                995
+              ]
+            },
+            "claim_id": "ss_875-C1"
+          },
+          {
+            "assertion": "The feeling of eeriness negatively influenced users' trust in the chatbot agent.",
+            "assertion_zh": "诡异感对用户对聊天机器人代理的信任产生了负面影响。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "negative",
+            "scope_condition": {
+              "population": "experiment participants (N = 185)",
+              "domain": "e-commerce chatbot interaction",
+              "ai_artifact": "chatbot agent",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "the feeling of eeriness negatively influenced users' trust in the chatbot agent",
+              "char_span": [
+                1001,
+                1080
+              ]
+            },
+            "claim_id": "ss_875-C2"
+          },
+          {
+            "assertion": "Trust, determined by the feeling of eeriness, significantly affected users' purchase intention and willingness to reuse the chatbot.",
+            "assertion_zh": "由诡异感决定的信任显著影响了用户的购买意愿和重复使用聊天机器人的意愿。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": "experiment participants (N = 185)",
+              "domain": "e-commerce chatbot interaction",
+              "ai_artifact": "chatbot agent",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "trust, determined by the feeling of eeriness, significantly affected users' purchase intention and willingness to reuse the chatbot",
+              "char_span": [
+                1085,
+                1216
+              ]
+            },
+            "claim_id": "ss_875-C3"
+          },
+          {
+            "assertion": "The relationship between humanization and eeriness was significantly moderated by the familiarity of the chatbot avatar.",
+            "assertion_zh": "拟人化与诡异感之间的关系受到聊天机器人头像熟悉度的显著调节。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "moderated",
+            "scope_condition": {
+              "population": "experiment participants (N = 185)",
+              "domain": "e-commerce chatbot interaction",
+              "ai_artifact": "chatbot agent avatar (celebrity vs. non-celebrity)",
+              "moderator_or_boundary": "avatar familiarity"
+            },
+            "provenance": {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "the relationship between humanization and eeriness significantly moderated by the familiarity of the chatbot avatar",
+              "char_span": [
+                1225,
+                1340
+              ]
+            },
+            "claim_id": "ss_875-C4"
+          }
+        ]
+      }
+    },
+    {
+      "paper_id": "ss_3563",
+      "original_id": "3563",
+      "title": "Talking body: the effect of body and voice anthropomorphism on perception of social agents",
+      "abstract": "Introduction In human-agent interaction, trust is often measured using human-trust constructs such as competence, benevolence, and integrity, however, it is unclear whether technology-trust constructs such as functionality, helpfulness, and reliability are more suitable. There is also evidence that perception of \"humanness\" measured through anthropomorphism varies based on the characteristics of the agent, but dimensions of anthropomorphism are not highlighted in empirical studies.Methods In order to study how different embodiments and qualities of speech of agents influence type of trust and dimensions of anthropomorphism in perception of the agent, we conducted an experiment using two agent \"bodies\", a speaker and robot, employing four levels of \"humanness of voice\", and measured perception of the agent using human-trust, technology-trust, and Godspeed series questionnaires.Results We found that the agents elicit both human and technology conceptions of trust with no significant difference, that differences in body and voice of an agent have no significant impact on trust, even though body and voice are both independently significant in anthropomorphism perception.Discussion Interestingly, the results indicate that voice may be a stronger characteristic in influencing the perception of agents (not relating to trust) than physical appearance or body. We discuss the implications of our findings for research on human-agent interaction and highlight future research areas.",
+      "paper_type": "empirical_quantitative",
+      "fairness_privacy_method": false,
+      "object_is_social": true,
+      "abstract_len": 1494,
+      "exact_duplicate_group": null,
+      "quality_flags": [
+        "structured_headings"
+      ],
+      "sentences": [
+        {
+          "sid": "S0",
+          "section_label": "Introduction",
+          "text": "Introduction In human-agent interaction, trust is often measured using human-trust constructs such as competence, benevolence, and integrity, however, it is unclear whether technology-trust constructs such as functionality, helpfulness, and reliability are more suitable.",
+          "char_span": [
+            0,
+            271
+          ]
+        },
+        {
+          "sid": "S1",
+          "section_label": "Introduction",
+          "text": "There is also evidence that perception of \"humanness\" measured through anthropomorphism varies based on the characteristics of the agent, but dimensions of anthropomorphism are not highlighted in empirical studies.",
+          "char_span": [
+            272,
+            486
+          ]
+        },
+        {
+          "sid": "S2",
+          "section_label": "Methods",
+          "text": "Methods In order to study how different embodiments and qualities of speech of agents influence type of trust and dimensions of anthropomorphism in perception of the agent, we conducted an experiment using two agent \"bodies\", a speaker and robot, employing four levels of \"humanness of voice\", and measured perception of the agent using human-trust, technology-trust, and Godspeed series questionnaires.",
+          "char_span": [
+            486,
+            889
+          ]
+        },
+        {
+          "sid": "S3",
+          "section_label": "Results",
+          "text": "Results We found that the agents elicit both human and technology conceptions of trust with no significant difference, that differences in body and voice of an agent have no significant impact on trust, even though body and voice are both independently significant in anthropomorphism perception.",
+          "char_span": [
+            889,
+            1185
+          ]
+        },
+        {
+          "sid": "S4",
+          "section_label": "Discussion",
+          "text": "Discussion Interestingly, the results indicate that voice may be a stronger characteristic in influencing the perception of agents (not relating to trust) than physical appearance or body.",
+          "char_span": [
+            1185,
+            1373
+          ]
+        },
+        {
+          "sid": "S5",
+          "section_label": "Discussion",
+          "text": "We discuss the implications of our findings for research on human-agent interaction and highlight future research areas.",
+          "char_span": [
+            1374,
+            1494
+          ]
+        }
+      ],
+      "extraction": {
+        "extraction_status": "ok",
+        "claims": [
+          {
+            "assertion": "Agents elicit both human and technology conceptions of trust with no significant difference between them.",
+            "assertion_zh": "智能体同时引发人类信任和技术信任两种概念，二者之间无显著差异。",
+            "claim_type": "null_or_negative_finding",
+            "polarity_or_direction": "null",
+            "scope_condition": {
+              "population": null,
+              "domain": "human-agent interaction",
+              "ai_artifact": "speaker and robot agents with four levels of voice humanness",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "We found that the agents elicit both human and technology conceptions of trust with no significant difference",
+              "char_span": [
+                897,
+                1006
+              ]
+            },
+            "claim_id": "ss_3563-C1"
+          },
+          {
+            "assertion": "Differences in body and voice of an agent have no significant impact on trust.",
+            "assertion_zh": "智能体在身体和声音上的差异对信任没有显著影响。",
+            "claim_type": "null_or_negative_finding",
+            "polarity_or_direction": "null",
+            "scope_condition": {
+              "population": null,
+              "domain": "human-agent interaction",
+              "ai_artifact": "speaker and robot agents with four levels of voice humanness",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "differences in body and voice of an agent have no significant impact on trust",
+              "char_span": [
+                1013,
+                1090
+              ]
+            },
+            "claim_id": "ss_3563-C2"
+          },
+          {
+            "assertion": "Body and voice are each independently significant in anthropomorphism perception.",
+            "assertion_zh": "身体和声音各自在拟人化感知中独立显著。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": null,
+              "domain": "human-agent interaction",
+              "ai_artifact": "speaker and robot agents with four levels of voice humanness",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "even though body and voice are both independently significant in anthropomorphism perception",
+              "char_span": [
+                1092,
+                1184
+              ]
+            },
+            "claim_id": "ss_3563-C3"
+          },
+          {
+            "assertion": "Voice may be a stronger characteristic than physical appearance or body in influencing perception of agents, not relating to trust.",
+            "assertion_zh": "在影响智能体感知（与信任无关）方面，声音可能是比物理外观或身体更强的特征。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": null,
+              "domain": "human-agent interaction",
+              "ai_artifact": "speaker and robot agents with four levels of voice humanness",
+              "moderator_or_boundary": "perception not relating to trust"
+            },
+            "provenance": {
+              "sent_ids": [
+                "S4"
+              ],
+              "verbatim_quote": "the results indicate that voice may be a stronger characteristic in influencing the perception of agents (not relating to trust) than physical appearance or body",
+              "char_span": [
+                1211,
+                1372
+              ]
+            },
+            "claim_id": "ss_3563-C4"
+          }
+        ]
+      }
+    },
+    {
+      "paper_id": "ss_435",
+      "original_id": "435",
+      "title": "Trust through words: The systemize-empathize-effect of language in task-oriented conversational agents",
+      "abstract": "Anthropomorphic design has received increasing interest in research on conversational agents (CAs) and artificial intelligence (AI). Research suggests that the design of the agents' language impacts trust and cognitive load by making the agent more \"human-like\". This research seeks to understand the impacts and limits of two dimensions of language-focused anthropomorphism - the agent's ability to empathize and signal the effort to engage with the users' feelings through language structure, and the agent's effort to systemize and take agency to drive the conversation using logic. We advance existing Theories of Mind (ToMs) with linguistic empathy theory to explain how language structure and logic used during the conversation impact two dimensions of system trust and cognitive load through systemizing and empathizing. We conducted a behavioral online experiment involving 277 residents who interacted with one of three online systems, varying in their interfaces' Systemizing-Empathizing capability: A menu-based interface (MUI) (no Systemizing Ability), a non-empathetic chatbot, and an empathetic chatbot (both with Systemizing Ability and Empathizing Ability). Half of the participants were emotionally disturbed to examine the moderating effects of anger. Our results revealed that systemizing, exhibited by both chatbots, lowers cognitive effort. The ability to empathize through language increased perceived helpfulness. While the empathetic chatbot was generally perceived as more trustworthy, this effect was reversed when users experienced anger: There is an uncanny valley effect, where empathizing through words has its limits. These findings advance research on anthropomorphism design and trust in CAs.",
+      "paper_type": "empirical_quantitative",
+      "fairness_privacy_method": false,
+      "object_is_social": true,
+      "abstract_len": 1725,
+      "exact_duplicate_group": null,
+      "quality_flags": [],
+      "sentences": [
+        {
+          "sid": "S0",
+          "section_label": null,
+          "text": "Anthropomorphic design has received increasing interest in research on conversational agents (CAs) and artificial intelligence (AI).",
+          "char_span": [
+            0,
+            132
+          ]
+        },
+        {
+          "sid": "S1",
+          "section_label": null,
+          "text": "Research suggests that the design of the agents' language impacts trust and cognitive load by making the agent more \"human-like\".",
+          "char_span": [
+            133,
+            262
+          ]
+        },
+        {
+          "sid": "S2",
+          "section_label": null,
+          "text": "This research seeks to understand the impacts and limits of two dimensions of language-focused anthropomorphism - the agent's ability to empathize and signal the effort to engage with the users' feelings through language structure, and the agent's effort to systemize and take agency to drive the conversation using logic.",
+          "char_span": [
+            263,
+            585
+          ]
+        },
+        {
+          "sid": "S3",
+          "section_label": null,
+          "text": "We advance existing Theories of Mind (ToMs) with linguistic empathy theory to explain how language structure and logic used during the conversation impact two dimensions of system trust and cognitive load through systemizing and empathizing.",
+          "char_span": [
+            586,
+            827
+          ]
+        },
+        {
+          "sid": "S4",
+          "section_label": null,
+          "text": "We conducted a behavioral online experiment involving 277 residents who interacted with one of three online systems, varying in their interfaces' Systemizing-Empathizing capability: A menu-based interface (MUI) (no Systemizing Ability), a non-empathetic chatbot, and an empathetic chatbot (both with Systemizing Ability and Empathizing Ability).",
+          "char_span": [
+            828,
+            1173
+          ]
+        },
+        {
+          "sid": "S5",
+          "section_label": null,
+          "text": "Half of the participants were emotionally disturbed to examine the moderating effects of anger.",
+          "char_span": [
+            1174,
+            1269
+          ]
+        },
+        {
+          "sid": "S6",
+          "section_label": null,
+          "text": "Our results revealed that systemizing, exhibited by both chatbots, lowers cognitive effort.",
+          "char_span": [
+            1270,
+            1361
+          ]
+        },
+        {
+          "sid": "S7",
+          "section_label": null,
+          "text": "The ability to empathize through language increased perceived helpfulness.",
+          "char_span": [
+            1362,
+            1436
+          ]
+        },
+        {
+          "sid": "S8",
+          "section_label": null,
+          "text": "While the empathetic chatbot was generally perceived as more trustworthy, this effect was reversed when users experienced anger: There is an uncanny valley effect, where empathizing through words has its limits.",
+          "char_span": [
+            1437,
+            1648
+          ]
+        },
+        {
+          "sid": "S9",
+          "section_label": null,
+          "text": "These findings advance research on anthropomorphism design and trust in CAs.",
+          "char_span": [
+            1649,
+            1725
+          ]
+        }
+      ],
+      "extraction": {
+        "extraction_status": "ok",
+        "claims": [
+          {
+            "assertion": "Systemizing exhibited by chatbots lowers cognitive effort.",
+            "assertion_zh": "聊天机器人表现出的系统化能力降低了认知努力。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": "online experiment participants",
+              "domain": "task-oriented conversational agents",
+              "ai_artifact": "chatbot with systemizing ability",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S6"
+              ],
+              "verbatim_quote": "Our results revealed that systemizing, exhibited by both chatbots, lowers cognitive effort.",
+              "char_span": [
+                1270,
+                1361
+              ]
+            },
+            "claim_id": "ss_435-C1"
+          },
+          {
+            "assertion": "The ability to empathize through language increased perceived helpfulness.",
+            "assertion_zh": "通过语言表达共情的能力提高了感知有用性。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": "online experiment participants",
+              "domain": "task-oriented conversational agents",
+              "ai_artifact": "empathetic chatbot",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S7"
+              ],
+              "verbatim_quote": "The ability to empathize through language increased perceived helpfulness.",
+              "char_span": [
+                1362,
+                1436
+              ]
+            },
+            "claim_id": "ss_435-C2"
+          },
+          {
+            "assertion": "The empathetic chatbot was generally perceived as more trustworthy.",
+            "assertion_zh": "共情聊天机器人总体上被认为更值得信任。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": "online experiment participants",
+              "domain": "task-oriented conversational agents",
+              "ai_artifact": "empathetic chatbot",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S8"
+              ],
+              "verbatim_quote": "While the empathetic chatbot was generally perceived as more trustworthy, this effect was reversed when users experienced anger: There is an uncanny valley effect, where empathizing through words has its limits.",
+              "char_span": [
+                1437,
+                1648
+              ]
+            },
+            "claim_id": "ss_435-C3"
+          },
+          {
+            "assertion": "When users experienced anger, the trust advantage of the empathetic chatbot was reversed, showing an uncanny valley effect where empathizing through words has limits.",
+            "assertion_zh": "当用户经历愤怒时，共情聊天机器人的信任优势发生逆转，表现出恐怖谷效应，即通过语言表达共情存在局限。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "negative",
+            "scope_condition": {
+              "population": "online experiment participants",
+              "domain": "task-oriented conversational agents",
+              "ai_artifact": "empathetic chatbot",
+              "moderator_or_boundary": "user anger"
+            },
+            "provenance": {
+              "sent_ids": [
+                "S8"
+              ],
+              "verbatim_quote": "While the empathetic chatbot was generally perceived as more trustworthy, this effect was reversed when users experienced anger: There is an uncanny valley effect, where empathizing through words has its limits.",
+              "char_span": [
+                1437,
+                1648
+              ]
+            },
+            "claim_id": "ss_435-C4"
+          }
+        ]
+      }
+    },
+    {
+      "paper_id": "ss_112",
+      "original_id": "112",
+      "title": "Perceived anthropomorphism and purchase intention using artificial intelligence technology: examining the moderated effect of trust",
+      "abstract": "PurposeThis study explores features that impact consumers' purchase intention through artificial intelligence (AI), because it is believed that through artificial intelligence, consumers' intention to purchase grows significantly, especially in the retail sector, whereby retailers provide lucrative offers to motivate consumers. The study develops a theoretical framework based on media-richness theory to investigate the role of perceived anthropomorphism toward an intention to purchase products using AI.Design/methodology/approachThe study is based on cross-sectional data through an online survey. The data have been analyzed using PLS-SEM and SPSS PROCESS macro.FindingsThe results show that consumers tend to demand anthropomorphized products to gain a better shopping experience and, therefore, demand features that attract and motivate them to purchase through artificial intelligence via mediating variables, such as perceived animacy and perceived intelligence. Moreover, trust in artificial intelligence moderates the relationship between perceived anthropomorphism and perceived animacy.Originality/valueThe study investigates and concludes with managerial and academic insights into consumer purchase intention through artificial intelligence in the retail and marketing sector.",
+      "paper_type": "empirical_quantitative",
+      "fairness_privacy_method": false,
+      "object_is_social": true,
+      "abstract_len": 1293,
+      "exact_duplicate_group": null,
+      "quality_flags": [
+        "structured_headings"
+      ],
+      "sentences": [
+        {
+          "sid": "S0",
+          "section_label": "Purpose",
+          "text": "PurposeThis study explores features that impact consumers' purchase intention through artificial intelligence (AI), because it is believed that through artificial intelligence, consumers' intention to purchase grows significantly, especially in the retail sector, whereby retailers provide lucrative offers to motivate consumers.",
+          "char_span": [
+            0,
+            329
+          ]
+        },
+        {
+          "sid": "S1",
+          "section_label": "Purpose",
+          "text": "The study develops a theoretical framework based on media-richness theory to investigate the role of perceived anthropomorphism toward an intention to purchase products using AI.",
+          "char_span": [
+            330,
+            508
+          ]
+        },
+        {
+          "sid": "S2",
+          "section_label": "Design/methodology/approach",
+          "text": "Design/methodology/approachThe study is based on cross-sectional data through an online survey.",
+          "char_span": [
+            508,
+            603
+          ]
+        },
+        {
+          "sid": "S3",
+          "section_label": "Design/methodology/approach",
+          "text": "The data have been analyzed using PLS-SEM and SPSS PROCESS macro.",
+          "char_span": [
+            604,
+            669
+          ]
+        },
+        {
+          "sid": "S4",
+          "section_label": "Findings",
+          "text": "FindingsThe results show that consumers tend to demand anthropomorphized products to gain a better shopping experience and, therefore, demand features that attract and motivate them to purchase through artificial intelligence via mediating variables, such as perceived animacy and perceived intelligence.",
+          "char_span": [
+            669,
+            973
+          ]
+        },
+        {
+          "sid": "S5",
+          "section_label": "Findings",
+          "text": "Moreover, trust in artificial intelligence moderates the relationship between perceived anthropomorphism and perceived animacy.",
+          "char_span": [
+            974,
+            1101
+          ]
+        },
+        {
+          "sid": "S6",
+          "section_label": "Originality/value",
+          "text": "Originality/valueThe study investigates and concludes with managerial and academic insights into consumer purchase intention through artificial intelligence in the retail and marketing sector.",
+          "char_span": [
+            1101,
+            1293
+          ]
+        }
+      ],
+      "extraction": {
+        "extraction_status": "ok",
+        "claims": [
+          {
+            "assertion": "Consumers tend to demand anthropomorphized products to gain a better shopping experience and therefore demand features that attract and motivate them to purchase through artificial intelligence via mediating variables such as perceived animacy and perceived intelligence.",
+            "assertion_zh": "消费者倾向于要求拟人化产品以获得更好的购物体验，因此通过感知生命性和感知智能等中介变量，要求能够吸引并激励他们通过人工智能进行购买的特征。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": null,
+              "domain": "retail",
+              "ai_artifact": "artificial intelligence",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S4"
+              ],
+              "verbatim_quote": "The results show that consumers tend to demand anthropomorphized products to gain a better shopping experience and, therefore, demand features that attract and motivate them to purchase through artificial intelligence via mediating variables, such as perceived animacy and perceived intelligence.",
+              "char_span": [
+                677,
+                973
+              ]
+            },
+            "claim_id": "ss_112-C1"
+          },
+          {
+            "assertion": "Trust in artificial intelligence moderates the relationship between perceived anthropomorphism and perceived animacy.",
+            "assertion_zh": "对人工智能的信任调节了感知拟人化与感知生命性之间的关系。",
+            "claim_type": "empirical_finding",
+            "polarity_or_direction": "positive",
+            "scope_condition": {
+              "population": null,
+              "domain": null,
+              "ai_artifact": "artificial intelligence",
+              "moderator_or_boundary": "trust in artificial intelligence"
+            },
+            "provenance": {
+              "sent_ids": [
+                "S5"
+              ],
+              "verbatim_quote": "Moreover, trust in artificial intelligence moderates the relationship between perceived anthropomorphism and perceived animacy.",
+              "char_span": [
+                974,
+                1101
+              ]
+            },
+            "claim_id": "ss_112-C2"
+          },
+          {
+            "assertion": "The study develops a theoretical framework based on media-richness theory to investigate the role of perceived anthropomorphism toward an intention to purchase products using AI.",
+            "assertion_zh": "本研究基于媒介丰富度理论构建了一个理论框架，以考察感知拟人化对使用人工智能购买产品意向的作用。",
+            "claim_type": "conceptual_or_definition",
+            "polarity_or_direction": null,
+            "scope_condition": {
+              "population": null,
+              "domain": null,
+              "ai_artifact": "artificial intelligence",
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S1"
+              ],
+              "verbatim_quote": "The study develops a theoretical framework based on media-richness theory to investigate the role of perceived anthropomorphism toward an intention to purchase products using AI.",
+              "char_span": [
+                330,
+                508
+              ]
+            },
+            "claim_id": "ss_112-C3"
+          },
+          {
+            "assertion": "The study is based on cross-sectional data collected through an online survey and analyzed using PLS-SEM and the SPSS PROCESS macro.",
+            "assertion_zh": "本研究基于通过在线调查收集的横截面数据，并使用PLS-SEM和SPSS PROCESS宏进行分析。",
+            "claim_type": "methodological",
+            "polarity_or_direction": null,
+            "scope_condition": {
+              "population": null,
+              "domain": null,
+              "ai_artifact": null,
+              "moderator_or_boundary": null
+            },
+            "provenance": {
+              "sent_ids": [
+                "S2",
+                "S3"
+              ],
+              "verbatim_quote": "Design/methodology/approachThe study is based on cross-sectional data through an online survey. The data have been analyzed using PLS-SEM and SPSS PROCESS macro.",
+              "char_span": [
+                508,
+                669
+              ]
+            },
+            "claim_id": "ss_112-C4"
+          }
+        ]
+      }
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "run_20261208_044348_7fecdc86",
+      "created_at": "2026-12-08T04:43:48.447891Z",
+      "mode": "isolated",
+      "viewpoint": "Enhancing the anthropomorphism (human-likeness) of AI agents increases user trust.",
+      "input_paper_ids": [
+        "ss_15",
+        "ss_875",
+        "ss_3563",
+        "ss_435",
+        "ss_112"
+      ],
+      "warnings": [],
+      "assessments": [
+        {
+          "paper_id": "ss_15",
+          "stance": "SUPPORT",
+          "confidence": 0.95,
+          "summary_zh": "聊天机器人的拟人化线索增强了参与者对聊天机器人的信任，并促进了纠正信息分享的行为意向。",
+          "scope_summary": "科学错误信息纠正情境下的AI聊天机器人，2×2被试间在线实验。",
+          "matched_claim_ids": [
+            "ss_15-C1"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S2"
+              ],
+              "verbatim_quote": "We found that anthropomorphic cues of the chatbot strengthened participant's trust in the chatbot and promoted correction sharing behavioral intentions.",
+              "char_span": [
+                438,
+                590
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Designing Chatbots for Misinformation Correction: Examining the Roles of Chatbot Expertise and Anthropomorphism",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "support",
+          "status": null,
+          "span_verified": true
+        },
+        {
+          "paper_id": "ss_875",
+          "stance": "REFUTE",
+          "confidence": 0.9,
+          "summary_zh": "该研究基于恐怖谷效应假设，发现增强聊天机器人拟人化会显著增加用户的诡异感，而诡异感又负面影响用户对聊天机器人的信任，即拟人化通过诡异感间接降低了信任。",
+          "scope_summary": "电商聊天机器人交互实验（N=185），操纵头像拟人化程度（超写实动画 vs 卡通静态）。",
+          "matched_claim_ids": [
+            "ss_875-C1",
+            "ss_875-C2"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "enhancing the human likeness of a chatbot agent significantly increased users' feeling of eeriness",
+              "char_span": [
+                897,
+                995
+              ],
+              "span_verified": true
+            },
+            {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "the feeling of eeriness negatively influenced users' trust in the chatbot agent",
+              "char_span": [
+                1001,
+                1080
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Uncanny Valley Effects on Chatbot Trust, Purchase Intention, and Adoption Intention in the Context of E-Commerce: The Moderating Role of Avatar Familiarity",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "oppose_or_qualify",
+          "status": null,
+          "span_verified": true
+        },
+        {
+          "paper_id": "ss_3563",
+          "stance": "REFUTE",
+          "confidence": 0.85,
+          "summary_zh": "该研究发现智能体的身体和声音差异对信任没有显著影响，尽管身体和声音各自在拟人化感知中独立显著，即拟人化提升并未带来信任提升。",
+          "scope_summary": "使用扬声器和机器人两种智能体身体、四种声音拟人化水平的实验，测量人类信任、技术信任和拟人化感知。",
+          "matched_claim_ids": [
+            "ss_3563-C2",
+            "ss_3563-C3"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "differences in body and voice of an agent have no significant impact on trust, even though body and voice are both independently significant in anthropomorphism perception",
+              "char_span": [
+                1013,
+                1184
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Talking body: the effect of body and voice anthropomorphism on perception of social agents",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "oppose_or_qualify",
+          "status": null,
+          "span_verified": true
+        },
+        {
+          "paper_id": "ss_435",
+          "stance": "QUALIFY",
+          "confidence": 0.85,
+          "summary_zh": "共情聊天机器人总体上被认为更值得信任，但当用户经历愤怒时该效应逆转，出现恐怖谷效应，说明语言共情式拟人化对信任的提升存在边界条件。",
+          "scope_summary": "在线行为实验，277名参与者，任务导向对话代理（菜单界面、非共情聊天机器人、共情聊天机器人），一半参与者被诱发愤怒情绪。",
+          "matched_claim_ids": [
+            "ss_435-C3",
+            "ss_435-C4"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S8"
+              ],
+              "verbatim_quote": "While the empathetic chatbot was generally perceived as more trustworthy, this effect was reversed when users experienced anger: There is an uncanny valley effect, where empathizing through words has its limits.",
+              "char_span": [
+                1437,
+                1648
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Trust through words: The systemize-empathize-effect of language in task-oriented conversational agents",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "oppose_or_qualify",
+          "status": null,
+          "span_verified": true
+        },
+        {
+          "paper_id": "ss_112",
+          "stance": "RELATED",
+          "confidence": 0.75,
+          "summary_zh": "该研究考察感知拟人化通过感知生命性和感知智能影响购买意向，并将信任作为调节变量（调节拟人化与感知生命性的关系），而非检验拟人化对信任的因果影响。",
+          "scope_summary": "零售/营销领域，使用人工智能的消费者购买意向研究；信任被建模为调节变量而非结果变量。",
+          "matched_claim_ids": [
+            "ss_112-C1",
+            "ss_112-C2"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S4"
+              ],
+              "verbatim_quote": "The results show that consumers tend to demand anthropomorphized products to gain a better shopping experience and, therefore, demand features that attract and motivate them to purchase through artificial intelligence via mediating variables, such as perceived animacy and perceived intelligence.",
+              "char_span": [
+                677,
+                973
+              ],
+              "span_verified": true
+            },
+            {
+              "sent_ids": [
+                "S5"
+              ],
+              "verbatim_quote": "Moreover, trust in artificial intelligence moderates the relationship between perceived anthropomorphism and perceived animacy.",
+              "char_span": [
+                974,
+                1101
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Perceived anthropomorphism and purchase intention using artificial intelligence technology: examining the moderated effect of trust",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "related",
+          "status": null,
+          "span_verified": true
+        }
+      ],
+      "buckets": {
+        "support": [
+          "ss_15"
+        ],
+        "oppose_or_qualify": [
+          "ss_875",
+          "ss_3563",
+          "ss_435"
+        ],
+        "related": [
+          "ss_112"
+        ],
+        "irrelevant": []
+      },
+      "conflict_analysis": {
+        "has_conflict": true,
+        "conflict_summary_zh": "关于拟人化是否提升用户信任，现有证据方向不一致：有研究支持拟人化线索增强信任，也有研究发现拟人化通过诡异感降低信任或对信任无显著影响，另有研究指出该效应受用户情绪等边界条件调节，还有研究将信任作为调节变量而非结果变量，因而未直接检验该因果方向。",
+        "disagreement_axes": [
+          {
+            "axis_type": "empirical_direction",
+            "description_zh": "拟人化对信任的效应方向存在分歧：ss_15报告拟人化线索增强信任；ss_875基于恐怖谷效应发现拟人化提升诡异感并间接降低信任；ss_3563发现身体与声音拟人化差异对信任无显著影响。",
+            "paper_ids": [
+              "ss_15",
+              "ss_875",
+              "ss_3563"
+            ]
+          },
+          {
+            "axis_type": "scope_or_moderator",
+            "description_zh": "效应是否成立取决于边界条件：ss_435发现共情聊天机器人总体上更可信，但当用户处于愤怒情绪时效应逆转，出现恐怖谷效应；ss_875则强调诡异感作为中介机制。",
+            "paper_ids": [
+              "ss_435",
+              "ss_875"
+            ]
+          },
+          {
+            "axis_type": "causal_role",
+            "description_zh": "信任在模型中的角色不同：多数研究将信任作为拟人化的结果变量，而ss_112将信任建模为调节变量（调节拟人化与感知生命性的关系），未检验拟人化对信任的因果影响。",
+            "paper_ids": [
+              "ss_112",
+              "ss_15",
+              "ss_875",
+              "ss_3563"
+            ]
+          },
+          {
+            "axis_type": "operationalization",
+            "description_zh": "拟人化的操作化方式不同：ss_15操纵聊天机器人拟人化线索，ss_875操纵头像拟人化程度（超写实动画 vs 卡通静态），ss_3563操纵智能体身体与声音的拟人化水平，ss_435以语言共情式表达作为拟人化操作，可能导致效应差异。",
+            "paper_ids": [
+              "ss_15",
+              "ss_875",
+              "ss_3563",
+              "ss_435"
+            ]
+          }
+        ]
+      },
+      "metrics": {
+        "span_resolvability_rate": 1.0,
+        "total_llm_calls": 6,
+        "latency_ms": 5468,
+        "unverified_evidence_count": 0
+      }
+    },
+    {
+      "run_id": "run_20261208_094022_ae8de113",
+      "created_at": "2026-12-08T09:40:22.665752Z",
+      "mode": "joint",
+      "viewpoint": "Enhancing the anthropomorphism (human-likeness) of AI agents increases user trust.",
+      "input_paper_ids": [
+        "ss_15",
+        "ss_875",
+        "ss_3563",
+        "ss_435",
+        "ss_112"
+      ],
+      "warnings": [],
+      "assessments": [
+        {
+          "paper_id": "ss_15",
+          "stance": "SUPPORT",
+          "confidence": 0.95,
+          "summary_zh": "聊天机器人的拟人化线索增强了参与者对聊天机器人的信任，并促进了纠正信息分享的行为意向。",
+          "scope_summary": "科学错误信息纠正情境下的AI聊天机器人实验。",
+          "matched_claim_ids": [
+            "ss_15-C1"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S2"
+              ],
+              "verbatim_quote": "We found that anthropomorphic cues of the chatbot strengthened participant's trust in the chatbot and promoted correction sharing behavioral intentions.",
+              "char_span": [
+                438,
+                590
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Designing Chatbots for Misinformation Correction: Examining the Roles of Chatbot Expertise and Anthropomorphism",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "support",
+          "status": null,
+          "span_verified": true
+        },
+        {
+          "paper_id": "ss_875",
+          "stance": "REFUTE",
+          "confidence": 0.9,
+          "summary_zh": "增强聊天机器人的人类相似度通过引发诡异感而降低用户信任，构成对拟人化提升信任的间接负向效应。",
+          "scope_summary": "电子商务情境下聊天机器人头像拟人化实验（N=185）。",
+          "matched_claim_ids": [
+            "ss_875-C1",
+            "ss_875-C2"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "enhancing the human likeness of a chatbot agent significantly increased users' feeling of eeriness",
+              "char_span": [
+                897,
+                995
+              ],
+              "span_verified": true
+            },
+            {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "the feeling of eeriness negatively influenced users' trust in the chatbot agent",
+              "char_span": [
+                1001,
+                1080
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Uncanny Valley Effects on Chatbot Trust, Purchase Intention, and Adoption Intention in the Context of E-Commerce: The Moderating Role of Avatar Familiarity",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "oppose_or_qualify",
+          "status": null,
+          "span_verified": true
+        },
+        {
+          "paper_id": "ss_3563",
+          "stance": "REFUTE",
+          "confidence": 0.85,
+          "summary_zh": "智能体在身体和声音上的拟人化差异对信任没有显著影响，尽管这些差异在拟人化感知上显著。",
+          "scope_summary": "扬声器与机器人智能体、四种声音人类度水平的实验。",
+          "matched_claim_ids": [
+            "ss_3563-C2"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S3"
+              ],
+              "verbatim_quote": "differences in body and voice of an agent have no significant impact on trust",
+              "char_span": [
+                1013,
+                1090
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Talking body: the effect of body and voice anthropomorphism on perception of social agents",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "oppose_or_qualify",
+          "status": null,
+          "span_verified": true
+        },
+        {
+          "paper_id": "ss_435",
+          "stance": "QUALIFY",
+          "confidence": 0.85,
+          "summary_zh": "共情聊天机器人总体上被认为更值得信任，但当用户经历愤怒时该效应逆转，出现恐怖谷效应。",
+          "scope_summary": "任务导向对话代理在线实验（N=277），以用户愤怒为调节条件。",
+          "matched_claim_ids": [
+            "ss_435-C3",
+            "ss_435-C4"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S8"
+              ],
+              "verbatim_quote": "While the empathetic chatbot was generally perceived as more trustworthy, this effect was reversed when users experienced anger: There is an uncanny valley effect, where empathizing through words has its limits.",
+              "char_span": [
+                1437,
+                1648
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Trust through words: The systemize-empathize-effect of language in task-oriented conversational agents",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "oppose_or_qualify",
+          "status": null,
+          "span_verified": true
+        },
+        {
+          "paper_id": "ss_112",
+          "stance": "RELATED",
+          "confidence": 0.8,
+          "summary_zh": "研究考察感知拟人化通过感知生命性和感知智能影响购买意向，且信任调节拟人化与感知生命性的关系，但未检验拟人化对信任的方向性影响。",
+          "scope_summary": "零售情境下AI感知拟人化与购买意向的横截面调查研究。",
+          "matched_claim_ids": [
+            "ss_112-C2"
+          ],
+          "evidence": [
+            {
+              "sent_ids": [
+                "S5"
+              ],
+              "verbatim_quote": "Moreover, trust in artificial intelligence moderates the relationship between perceived anthropomorphism and perceived animacy.",
+              "char_span": [
+                974,
+                1101
+              ],
+              "span_verified": true
+            }
+          ],
+          "title": "Perceived anthropomorphism and purchase intention using artificial intelligence technology: examining the moderated effect of trust",
+          "paper_type": "empirical_quantitative",
+          "ui_bucket": "related",
+          "status": null,
+          "span_verified": true
+        }
+      ],
+      "buckets": {
+        "support": [
+          "ss_15"
+        ],
+        "oppose_or_qualify": [
+          "ss_875",
+          "ss_3563",
+          "ss_435"
+        ],
+        "related": [
+          "ss_112"
+        ],
+        "irrelevant": []
+      },
+      "conflict_analysis": {
+        "has_conflict": true,
+        "conflict_summary_zh": "关于拟人化是否提升用户信任，现有证据方向不一：有研究支持拟人化线索增强信任，也有研究发现拟人化通过诡异感降低信任或对信任无显著影响，另有研究指出效应受用户情绪（如愤怒）调节而反转。",
+        "disagreement_axes": [
+          {
+            "axis_type": "empirical_direction",
+            "description_zh": "拟人化对信任的效应方向存在分歧：ss_15报告正向增强，ss_875报告通过诡异感的负向间接效应，ss_3563报告无显著影响。",
+            "paper_ids": [
+              "ss_15",
+              "ss_875",
+              "ss_3563"
+            ]
+          },
+          {
+            "axis_type": "scope_or_moderator",
+            "description_zh": "效应是否成立取决于情境与调节变量：ss_435显示共情聊天机器人总体更可信，但用户愤怒时效应反转；ss_875强调诡异感的中介作用。",
+            "paper_ids": [
+              "ss_435",
+              "ss_875"
+            ]
+          },
+          {
+            "axis_type": "causal_role",
+            "description_zh": "信任在因果结构中的角色不同：ss_112将信任视为调节变量（调节拟人化与感知生命性的关系），而非拟人化的结果变量，未检验拟人化对信任的方向性影响。",
+            "paper_ids": [
+              "ss_112"
+            ]
+          }
+        ]
+      },
+      "metrics": {
+        "span_resolvability_rate": 1.0,
+        "total_llm_calls": 2,
+        "latency_ms": 5062,
+        "unverified_evidence_count": 0
+      }
+    }
+  ]
+}

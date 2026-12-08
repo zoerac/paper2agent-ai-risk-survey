@@ -1,7 +1,7 @@
 import type { ConflictReport, Health, RunSummary } from "../types";
 import { cx, Spinner } from "./ui";
 
-export type HealthStatus = "checking" | "online" | "offline";
+export type HealthStatus = "checking" | "online" | "static" | "offline";
 
 interface Props {
   health: Health | null;
@@ -81,6 +81,16 @@ export function Header({
           <span className="inline-flex items-center gap-1.5 rounded-full border border-hairline bg-paper px-2.5 py-1 text-[11.5px] text-muted">
             <Spinner className="h-3 w-3" /> 连接后端…
           </span>
+        ) : healthStatus === "static" ? (
+          <button
+            type="button"
+            onClick={onRetryHealth}
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#B45309]/30 bg-[#FFFBEB] px-2.5 py-1 text-[11.5px] text-[#B45309] hover:border-[#B45309]/60"
+            title="当前为静态 Mock 演示（Golden 5 篇）；点击尝试重连本地后端 127.0.0.1:8765"
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" />
+            静态 Mock · 5 篇原文
+          </button>
         ) : (
           <button
             type="button"

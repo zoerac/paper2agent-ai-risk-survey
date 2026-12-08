@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { api, ApiError, isAbortError } from "../api";
+import { staticPapers } from "../mockDemo";
 import {
   MAX_PAPERS,
   PAPER_TYPES,
@@ -15,6 +16,7 @@ const PAGE_SIZE = 25;
 
 interface Props {
   online: boolean;
+  staticMode: boolean;
   presets: Preset[];
   presetsFromBackend: boolean;
   onLoadPreset: (preset: Preset) => void;
@@ -81,6 +83,7 @@ function progressStage(elapsedMs: number, mode: AnalysisMode, n: number): string
 export function PaperPicker(props: Props) {
   const {
     online,
+    staticMode,
     presets,
     presetsFromBackend,
     onLoadPreset,
@@ -116,6 +119,14 @@ export function PaperPicker(props: Props) {
   useEffect(() => setPage(1), [debouncedQ, paperType]);
 
   useEffect(() => {
+    if (!online && staticMode) {
+      const res = staticPapers({ q: debouncedQ, paper_type: paperType, page, page_size: PAGE_SIZE });
+      setList({ total: res.total, items: res.items });
+      setListError(null);
+      setListLoading(false);
+      onSeen(res.items);
+      return;
+    }
     if (!online) return;
     const ctrl = new AbortController();
     setListLoading(true);
@@ -135,8 +146,9 @@ export function PaperPicker(props: Props) {
       });
     return () => ctrl.abort();
     // onSeen is stable (useCallback in App)
-  }, [online, debouncedQ, paperType, page, onSeen]);
+  }, [online, staticMode, debouncedQ, paperType, page, onSeen]);
 
+  const canInteract = online || staticMode;
   const selectedSet = useMemo(() => new Set(selectedIds), [selectedIds]);
   const warnings = useMemo(
     () => computeSelectionWarnings(selectedIds, metaById),
@@ -144,7 +156,7 @@ export function PaperPicker(props: Props) {
   );
   const totalPages = list ? Math.max(1, Math.ceil(list.total / PAGE_SIZE)) : 1;
   const full = selectedIds.length >= MAX_PAPERS;
-  const canRun = online && !running && selectedIds.length >= 1 && viewpoint.trim().length > 0;
+  const canRun = canInteract && !running && selectedIds.length >= 1 && viewpoint.trim().length > 0;
 
   return (
     <aside className="flex min-h-0 flex-col border-r border-hairline bg-paper">
@@ -156,7 +168,9 @@ export function PaperPicker(props: Props) {
           <div className="mb-2 flex items-baseline justify-between">
             <p className="eyebrow">一键黄金样例</p>
             {!presetsFromBackend && (
-              <span className="text-[10.5px] text-muted">内置 · 后端预设不可用</span>
+              <span className="text-[10.5px] text-muted">
+                {staticMode ? "静态演示 · Golden 5 篇" : "内置 · 后端预设不可用"}
+              </span>
             )}
           </div>
           <div className="space-y-2">
@@ -196,7 +210,11 @@ export function PaperPicker(props: Props) {
 
         {/* Search */}
         <section>
-          <p className="eyebrow mb-2">检索 2,477 篇（paper_id / 标题 / 摘要关键词）</p>
+          <p className="eyebrow mb-2">
+            {staticMode
+              ? "检索 Golden 5 篇演示原文（本地全库 2,477 篇）"
+              : "检索 2,477 篇（paper_id / 标题 / 摘要关键词）"}
+          </p>
           <div className="flex gap-2">
             <div className="relative min-w-0 flex-1">
               <input
@@ -226,7 +244,7 @@ export function PaperPicker(props: Props) {
           </div>
 
           <div className="mt-2 overflow-hidden rounded-lg border border-hairline bg-card">
-            {!online ? (
+            {!canInteract ? (
               <p className="px-3 py-6 text-center text-[12.5px] text-muted">
                 后端未连接，暂无法检索。仍可使用上方黄金样例填充篮子。
               </p>
@@ -573,13 +591,15 @@ export function PaperPicker(props: Props) {
               <span className="ml-2 font-mono text-[11px] opacity-60">⌘↵</span>
             </button>
             <p className="mt-1.5 text-center text-[11px] text-muted">
-              {!online
+              {!canInteract
                 ? "后端离线，无法运行分析"
                 : selectedIds.length === 0
                   ? "请先选择至少 1 篇论文"
                   : !viewpoint.trim()
                     ? "请输入观点 Q"
-                    : `${selectedIds.length} 篇 · ${mode === "isolated" ? "单篇盲判" : "联合基线"}${useMock ? " · Mock" : ""}`}
+                    : `${selectedIds.length} 篇 · ${mode === "isolated" ? "单篇盲判" : "联合基线"}${
+                        useMock ? " · Mock" : staticMode ? " · 静态演示" : ""
+                      }`}
             </p>
           </>
         )}

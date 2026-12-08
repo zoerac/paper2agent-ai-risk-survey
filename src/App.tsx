@@ -1,5 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { api, ApiError, isAbortError } from "./api";
+import {
+  staticAnalyze,
+  staticHealth,
+  staticPaper,
+  staticPresets,
+  staticRun,
+  staticRuns,
+} from "./mockDemo";
 import { AbstractProvenance } from "./components/AbstractProvenance";
 import { EvidenceBoard } from "./components/EvidenceBoard";
 import { Header, type HealthStatus } from "./components/Header";
@@ -81,10 +89,23 @@ export default function App() {
   const [details, setDetails] = useState<Record<string, DetailState>>({});
   const detailsRef = useRef(details);
   detailsRef.current = details;
+  const staticModeRef = useRef(false);
+  staticModeRef.current = healthStatus === "static";
 
   const ensurePaperDetail = useCallback(async (paperId: string, force = false) => {
     const cur = detailsRef.current[paperId];
     if (!force && (cur?.status === "loading" || cur?.status === "ok")) return;
+    if (staticModeRef.current) {
+      try {
+        const data = staticPaper(paperId);
+        setDetails((prev) => ({ ...prev, [paperId]: { status: "ok", data } }));
+        setMetaById((prev) => ({ ...prev, [paperId]: metaFromDetail(data) }));
+      } catch (err) {
+        const message = err instanceof Error ? err.message : "加载论文详情失败";
+        setDetails((prev) => ({ ...prev, [paperId]: { status: "error", message } }));
+      }
+      return;
+    }
     setDetails((prev) => ({ ...prev, [paperId]: { status: "loading" } }));
     try {
       const data = await api.paper(paperId);
@@ -99,7 +120,7 @@ export default function App() {
 
   // Hydrate missing metadata for selected paper IDs (so basket shows titles & duplicate/truncation warnings)
   useEffect(() => {
-    if (healthStatus !== "online") return;
+    if (healthStatus !== "online" && healthStatus !== "static") return;
     const missing = selectedIds.filter((id) => !metaById[id]);
     if (missing.length === 0) return;
     missing.forEach((id) => {
@@ -138,6 +159,16 @@ export default function App() {
     async (runId: string, syncInputs = true) => {
       setReportLoading(true);
       setRunError(null);
+      if (staticModeRef.current) {
+        try {
+          applyReport(staticRun(runId), syncInputs);
+        } catch (err) {
+          setRunError(err instanceof Error ? err.message : "加载演示运行失败");
+        } finally {
+          setReportLoading(false);
+        }
+        return;
+      }
       try {
         const r = await api.run(runId);
         applyReport(r, syncInputs);
@@ -155,6 +186,7 @@ export default function App() {
     setHealthStatus("checking");
     try {
       const h = await api.health();
+      staticModeRef.current = false;
       setHealth(h);
       setHealthStatus("online");
 
@@ -178,11 +210,20 @@ export default function App() {
       setRunsLoading(false);
     } catch (err) {
       if (isAbortError(err)) return;
-      setHealth(null);
-      setHealthStatus("offline");
+      staticModeRef.current = true;
+      setHealth(staticHealth());
+      setHealthStatus("static");
+      setPresets(staticPresets());
+      setPresetsFromBackend(false);
+      const list = staticRuns();
+      setRuns(list);
       setRunsLoading(false);
+      if (list.length > 0) {
+        const preferred = list.find((r) => r.mode === "isolated" && r.has_conflict) ?? list[0];
+        applyReport(staticRun(preferred.run_id), true);
+      }
     }
-  }, [loadRunById]);
+  }, [applyReport, loadRunById]);
 
   useEffect(() => {
     void bootstrapBackend();
@@ -246,6 +287,22 @@ export default function App() {
 
   const handleRunAnalyze = useCallback(async () => {
     if (selectedIds.length === 0 || !viewpoint.trim() || running) return;
+    if (staticModeRef.current) {
+      setRunError(null);
+      try {
+        const res = staticAnalyze({
+          paper_ids: selectedIds,
+          viewpoint: viewpoint.trim(),
+          mode,
+          use_mock: useMock,
+        });
+        setRuns(staticRuns());
+        applyReport(res, false);
+      } catch (err) {
+        setRunError(err instanceof Error ? err.message : "静态演示分析失败");
+      }
+      return;
+    }
     runAbortRef.current?.abort();
     const ctrl = new AbortController();
     runAbortRef.current = ctrl;
@@ -369,6 +426,14 @@ export default function App() {
         onExportMarkdown={() => report && exportMarkdown(report)}
       />
 
+      {healthStatus === "static" && (
+        <div className="shrink-0 border-b border-hairline bg-parchment/60 px-5 py-1.5 text-[12px] text-ink-soft">
+          静态 Mock 演示模式（GitHub Pages / 无后端环境）：已内置 Golden 5 篇原文与实测/规则分析，支持切换{" "}
+          <span className="font-mono">isolated</span> vs <span className="font-mono">joint</span>、修改观点跑 Mock
+          及 <span className="font-mono">char_span</span> 原句高亮；全量 2,477 篇请本地启动 FastAPI 后端。
+        </div>
+      )}
+
       {healthStatus === "offline" && (
         <div className="shrink-0 border-b border-hairline bg-card px-5 py-2">
           <WarningBar>
@@ -387,6 +452,7 @@ export default function App() {
       <div className="grid min-h-0 flex-1 grid-cols-1 lg:grid-cols-[336px_minmax(420px,1fr)_396px]">
         <PaperPicker
           online={healthStatus === "online"}
+          staticMode={healthStatus === "static"}
           presets={presets}
           presetsFromBackend={presetsFromBackend}
           onLoadPreset={handleLoadPreset}
