@@ -1,13 +1,28 @@
-# SS7k NanoCitation · Web Preview Demo 使用指南
+# SS7k NanoCitation · 分歧保留型文献证据工作台
 
-本工作台面向 SS7k Stage 1b `core_ss_ai`（2,477 篇英文社科×AI 标题与摘要），演示**「NanoCitation 句级溯源封装 + 分歧保留型多文献立场分析」**的一期完整闭环。
+面向英文社科 × AI 文献的 **「NanoCitation 句级溯源封装 + 分歧保留型多文献立场分析」** 一期原型。
 
+- 离线单文件演示：**[outputs/nanocitation-demo.html](outputs/nanocitation-demo.html)**
 - 一期详细规格书：[outputs/SPEC.md](outputs/SPEC.md)
 - 前期技术路线调研：[outputs/paper2agent-ai-risk-survey.md](outputs/paper2agent-ai-risk-survey.md)
 
 ---
 
-## 一、如何启动与打开
+## 零、极简使用：单文件 HTML 离线演示（推荐）
+
+无需安装 Python、Node 或配置任何 API Key，直接用浏览器双击打开 **[outputs/nanocitation-demo.html](outputs/nanocitation-demo.html)**（`file://` 即可运行）。
+
+1. **内置内容**：已预装 Golden 5 篇原文（`ss_15`、`ss_875`、`ss_3563`、`ss_435`、`ss_112`）、DeepSeek 抽取的原子论断 `NanoClaim`，以及两组真实对比存档（`isolated` 单篇盲判 4 条分歧轴 vs `joint` 联合基线 3 条分歧轴）。
+2. **开箱体验 4 步**：
+   - **切模式看消融**：在顶部「历史运行」下拉框直接切换 `ISO`（单篇盲判）与 `JNT`（联合基线），对比立场分布与分歧轴差异。
+   - **核对原文溯源**：点击中栏任意证据卡、引句或分歧轴里的 `paper_id`，右侧自动展开原摘要并按 `char_span` 精准高亮原句（顶部显示 `Span ✓`）。
+   - **看原子论断**：展开右侧下方 `Extracted NanoClaims`，点任意论断可联动定位原句与四元组适用边界（样本 / 领域 / AI 制品 / 调节条件）。
+   - **自行试跑与导出**：左栏支持按关键词筛选这 5 篇、勾选子集或改写观点 `Q` 跑浏览器端 Mock 规则；右上角支持一键导出 `JSON` / `Markdown` 简报。
+3. **能力边界**：本 HTML 仅含 5 篇示例原文与前端 Mock 规则；如需检索全量 2,477 篇或调用真实 DeepSeek 推理，请按下方本地部署说明启动后端。
+
+---
+
+## 一、本地完整版：如何启动与打开
 
 Web Demo 由 **FastAPI 后端（`127.0.0.1:8765`）** 和 **Vite 前端（`http://localhost:5173`，`/api` 自动代理到 `8765`）** 组成。
 
